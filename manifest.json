@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Turquoise",
-  "description": "Minimalist Turquoise by mykeura",
+  "description": "A minimal Chrome theme: soft turquoise frame, pale seafoam surfaces, neutral gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
