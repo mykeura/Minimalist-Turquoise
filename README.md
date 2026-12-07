@@ -4,7 +4,7 @@ A minimal Chrome theme in a bright, watery palette, by Miguel Euraque.
 
 A soft turquoise frame, a pale seafoam toolbar and new tab page, and neutral gray text. The palette balances blue and green in a bright, watery turquoise.
 
-![Minimalist Turquoise Theme Preview](images/preview.png)
+![Minimalist Turquoise Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
